@@ -14,6 +14,7 @@ object Site {
 
     val apiUrl get() = "$baseUrl/api/mobile/v1/"
     val portalUrl get() = "$baseUrl/learnerlogin"
-    val privacyUrl get() = "$baseUrl/privacy"
-    val termsUrl get() = "$baseUrl/terms"
+    /** The company's privacy and terms pages, the same for every app of the group. */
+    const val privacyUrl = "https://www.tertiaryinfotech.com/privacy"
+    const val termsUrl = "https://www.tertiaryinfotech.com/terms"
 }

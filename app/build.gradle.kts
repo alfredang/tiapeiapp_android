@@ -75,4 +75,5 @@ dependencies {
     // Certificates open in a Custom Tab (the user's browser, inside the app).
     implementation("androidx.browser:browser:1.8.0")
     debugImplementation("androidx.compose.ui:ui-tooling")
+    testImplementation("junit:junit:4.13.2")
 }

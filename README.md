@@ -53,6 +53,17 @@ adb shell am start -n com.tertiaryinfotech.tiapeiapp/com.tertiaryinfotech.tiapei
 
 ## Privacy
 
-The app stores only the sign-in token and the chosen view, encrypted on the device. It has no analytics, advertising or tracking. Privacy policy: https://www.tertiaryinfotech.edu.sg/privacy
+The app stores only the sign-in token and the chosen view, encrypted on the device. It has no analytics, advertising or tracking. Privacy policy: https://www.tertiaryinfotech.com/privacy · Terms: https://www.tertiaryinfotech.com/terms
 
 © 2026 Tertiary Infotech Academy Pte Ltd
+
+## Tests
+
+```bash
+export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+./gradlew :app:testDebugUnitTest
+```
+
+## Release
+
+Version 1.0 (versionCode 1) was sent for review on the Google Play production track on 8 Dec 2026, on the corporate developer account. Store text, screenshots and the feature graphic are in `store/` and `play-assets/`; release notes in `CHANGELOG.md`. The upload keystore (`keystore/`) and `keystore.properties` are not committed: keep a backup, since updates must be signed with the same upload key.
