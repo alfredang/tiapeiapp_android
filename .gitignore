@@ -1,0 +1,26 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild
+.cxx
+*.keystore
+*.jks
+keystore.properties
+play-service-account*.json
+.playwright-mcp/
+
+# Secrets & build output (never pushed)
+.env
+.env.*
+.kotlin/
+
+# Distribution archives (rebuildable — never pushed to GitHub)
+*.zip
+
+# Source material the project was derived from — not ours to republish.
+**/reference/
+__pycache__/
